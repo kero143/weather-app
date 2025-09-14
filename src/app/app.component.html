@@ -1,0 +1,30 @@
+<div class="app-container">
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <h2 class="logo">WEATHER</h2>
+    <nav>
+      <a routerLink="/dashboard" routerLinkActive="active">
+        <i class="fas fa-th-large"></i> Dashboard
+      </a>
+      <a routerLink="/locations" routerLinkActive="active">
+        <i class="fas fa-map-marker-alt"></i> Locations
+      </a>
+      <a routerLink="/maps" routerLinkActive="active">
+        <i class="fas fa-map"></i> Map
+      </a>
+      <a routerLink="/settings" routerLinkActive="active">
+        <i class="fas fa-cog"></i> Settings
+      </a>
+    </nav>
+  </aside>
+
+
+  <main class="content">
+    <router-outlet></router-outlet>
+  </main>
+</div>
+
+
+
+
+

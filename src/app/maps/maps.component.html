@@ -1,0 +1,12 @@
+<div class="maps">
+  <h2>Weather Map</h2>
+
+  <div class="map-container">
+    <p>🗺️ Map will be displayed here</p>
+    <iframe [src]="url" width="600" height="450" frameborder="0" style="border:0" allowfullscreen></iframe>
+    <div class="location-input">
+      <input type="text" placeholder="Enter location" #locationInput />
+      <button (click)="updateMap(locationInput.value)">Update Map</button>
+  </div>
+</div>
+

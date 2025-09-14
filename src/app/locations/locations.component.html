@@ -1,0 +1,9 @@
+<div class="locations">
+  <h2>Saved Locations</h2>
+
+  <div class="location-card" *ngFor="let loc of locations">
+    <h3>{{ loc.city }}</h3>
+    <p>{{ loc.temperature }}°C</p>
+    <p>{{ loc.description }}</p>
+  </div>
+</div>
